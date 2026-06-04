@@ -28,3 +28,6 @@ venv/
 # 临时文件
 *.tmp
 *.bak
+
+# Eval 工作区（测试数据和结果不入库）
+app-market-review-workspace/
