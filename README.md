@@ -17,7 +17,7 @@
 ## 快速开始
 
 ```bash
-git clone https://github.com/icarusxie/app-market-review.git ~/code/app-market-review
+git clone https://github.com/BestAatroxCN/app-market-review.git ~/code/app-market-review
 mkdir -p ~/.claude/skills
 ln -s ~/code/app-market-review/skills/app-market-review ~/.claude/skills/
 ```
