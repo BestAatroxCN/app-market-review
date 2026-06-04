@@ -1,0 +1,30 @@
+# 凭据文件
+*.p8
+*.p12
+*.cer
+*.mobileprovision
+*.keystore
+*.jks
+*.pem
+config.json
+.env*
+
+# macOS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 临时文件
+*.tmp
+*.bak
